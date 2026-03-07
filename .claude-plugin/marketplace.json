@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dvdsgl-claude-imessage",
+  "description": "iMessage integration for Claude Code",
+  "owner": {
+    "name": "David Siegel",
+    "email": "djsiegel@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "imessage",
+      "description": "iMessage integration for Claude Code - read messages, send replies, and run autonomous agents via iMessage",
+      "version": "1.0.0",
+      "author": {
+        "name": "David Siegel",
+        "email": "djsiegel@gmail.com"
+      },
+      "source": ".",
+      "category": "productivity",
+      "homepage": "https://github.com/dvdsgl/claude-imessage"
+    }
+  ]
+}
