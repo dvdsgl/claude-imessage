@@ -164,7 +164,7 @@ Configure the daemon via environment variables in `~/.claude-imessage.env`:
 | `IMESSAGE_CONTACT_NAME` | Yes | Name of the person who will message the agent |
 | `IMESSAGE_CONTACT_EMAIL` | No | iMessage email of the person (if they use email for iMessage) |
 | `IMESSAGE_CHECK_INTERVAL` | No | Check interval in seconds (default: 1) |
-| `IMESSAGE_TMP_DIR` | No | Directory for logs (default: ~/tmp/imessage) |
+| `IMESSAGE_TMP_DIR` | No | Directory for logs (default: `./tmp`, relative to the plugin directory) |
 
 ### Example Configuration
 
